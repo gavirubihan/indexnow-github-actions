@@ -69390,3 +69390,25 @@ Step 3: Identifying new URLs...
 [2026-12-09 06:00:18] Found sub-sitemap: https://neovise.me/sitemap-tags.xml
 [2026-12-09 06:00:19] Loaded history for 183 URLs
 [2026-12-09 06:00:19] DEBUG: Checking https://neovise.me/li-fi-technology-explained-the-future-of-wireless-light-based-internet/: Sitemap=2026-03-29T04:05:21.000Z History=2026-03-29T04:05:21.996Z
+[2026-12-09 21:28:22] Fetching sitemap from https://neovise.me/sitemap.xml
+[2026-12-09 21:28:23] Found sub-sitemap: https://neovise.me/sitemap-pages.xml
+[2026-12-09 21:28:24] Found sub-sitemap: https://neovise.me/sitemap-posts.xml
+[2026-12-09 21:28:24] Found sub-sitemap: https://neovise.me/sitemap-authors.xml
+[2026-12-09 21:28:25] Found sub-sitemap: https://neovise.me/sitemap-tags.xml
+[2026-12-09 21:28:26] Loaded history for 183 URLs
+[2026-12-09 21:28:26] Updated content: https://neovise.me/rss/latest/ (2026-12-09T07:25:18.483Z > 2026-11-14T06:14:50.366Z)
+[2026-12-09 21:28:26] Updated content: https://neovise.me/ (2026-12-09T07:25:18.483Z > 2026-11-14T06:14:50.391Z)
+[2026-12-09 21:28:26] Updated content: https://neovise.me/llms/ (2026-12-09T07:25:18.482Z > 2026-11-14T06:14:50.366Z)
+[2026-12-09 21:28:26] DEBUG: Checking https://neovise.me/li-fi-technology-explained-the-future-of-wireless-light-based-internet/: Sitemap=2026-03-29T04:05:21.000Z History=2026-03-29T04:05:21.996Z
+[2026-12-09 21:28:26] Updated content: https://neovise.me/author/gaviru/ (2026-12-09T07:19:30.000Z > 2026-11-27T06:18:06.283Z)
+[2026-12-09 21:28:26] Submitting 4 URLs...
+[2026-12-09 21:28:26] DEBUG: Payload host: neovise.me
+[2026-12-09 21:28:26] DEBUG: Payload URL count: 4
+[2026-12-09 21:28:26] DEBUG: Response status: 200
+[2026-12-09 21:28:26] DEBUG: Response body: (empty)
+[2026-12-09 21:28:26] SUCCESS: 4 URLs submitted (Status: 200)
+[2026-12-09 21:28:26] DEBUG: Submission success = True
+[2026-12-09 21:28:26] DEBUG: Starting history update...
+[2026-12-09 21:28:26] DEBUG: Updated 4 URLs in history dict
+[2026-12-09 21:28:26] Saved history to submission_history.json
+[2026-12-09 21:28:26] DEBUG: save_submission_history returned True
