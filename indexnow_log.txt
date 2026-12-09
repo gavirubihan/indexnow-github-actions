@@ -69383,3 +69383,10 @@ Step 3: Identifying new URLs...
 [2026-12-08 21:29:05] Found sub-sitemap: https://neovise.me/sitemap-tags.xml
 [2026-12-08 21:29:06] Loaded history for 183 URLs
 [2026-12-08 21:29:06] DEBUG: Checking https://neovise.me/li-fi-technology-explained-the-future-of-wireless-light-based-internet/: Sitemap=2026-03-29T04:05:21.000Z History=2026-03-29T04:05:21.996Z
+[2026-12-09 06:00:15] Fetching sitemap from https://neovise.me/sitemap.xml
+[2026-12-09 06:00:16] Found sub-sitemap: https://neovise.me/sitemap-pages.xml
+[2026-12-09 06:00:17] Found sub-sitemap: https://neovise.me/sitemap-posts.xml
+[2026-12-09 06:00:18] Found sub-sitemap: https://neovise.me/sitemap-authors.xml
+[2026-12-09 06:00:18] Found sub-sitemap: https://neovise.me/sitemap-tags.xml
+[2026-12-09 06:00:19] Loaded history for 183 URLs
+[2026-12-09 06:00:19] DEBUG: Checking https://neovise.me/li-fi-technology-explained-the-future-of-wireless-light-based-internet/: Sitemap=2026-03-29T04:05:21.000Z History=2026-03-29T04:05:21.996Z
